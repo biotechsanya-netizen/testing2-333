@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+    <title>Supply Sales</title>
+
+   <meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <style>
+    body {
+      background: linear-gradient(to bottom, #92c0f0, #f0f0f0);
+      height: 100vh;
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      color: #333;
+
+    }
+
+	.navbar {
+    background: transparent !important;
+    box-shadow: none;
+	}
+
+  input { display: none; }
+  .reveal { display: none; }
+  input:checked + label + .reveal {
+    display: block;
+  }
+
+  label {
+      background: #4a90e2;
+      color: rgb(0, 0, 0);
+      width: 600px;
+      padding:35px;
+      cursor: pointer;
+      font-size: 32px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      border-radius: 8px;
+      line-height: 1;
+    }
+
+    .image-graphs {
+      height: 300px;
+      width: 500px;
+    }
+
+    .image-artsy{
+      float: right;
+      margin-left: 50px;
+      height:350px;
+      width: 400px
+
+    }
+
+    .sidebar {
+      width: 150px;
+      position: fixed;
+      top: 0;
+      left: 0;
+      background: transparent;
+      padding: 20px;
+    }
+
+
+  </style>
+
+	<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.1.3/css/bootstrap.min.css">
+	<style> .btn{border:1px solid black; padding:5px;display:inline-block} </style>
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.3/umd/popper.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.1.3/js/bootstrap.min.js"></script>
+
+
+
+</head>
+
+<body>
+    	<div class = "container">
+		<div class = "row">
+			<div class = "col-md-12">
+
+                <nav class="navbar navbar-expand-lg navbar-light">
+					<a class="navbar-brand" href="#">Menu</a>
+					<button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+					  <span class="navbar-toggler-icon"></span>
+					</button>
+					<div class="collapse navbar-collapse" id="navbarSupportedContent">
+					  <ul class="navbar-nav mr-auto">
+						<li class="nav-item active">
+						  <a class="nav-link" href="index.html">Regional Performance<span class="sr-only">(current)</span></a>
+						</li>
+
+                        <ul class="navbar-nav mr-auto">
+						<li class="nav-item active">
+						  <a class="nav-link" href="page2.html">Top-Bottom Products<span class="sr-only">(current)</span></a>
+						</li>
+
+                        <ul class="navbar-nav mr-auto">
+						<li class="nav-item active">
+						  <a class="nav-link" href="page3.html">Sale Trends<span class="sr-only">(current)</span></a>
+						</li>
+
+					  </ul>
+					</div>
+                </nav>
+
+        <div class="sidebar">
+          <a href="https://mcgill-my.sharepoint.com/:x:/r/personal/sadaf_mussaferzada_mail_mcgill_ca/Documents/SampleData%20(1).xlsx?d=w11bf7f1775824a3a81580ee8825c1b0e&csf=1&web=1&e=svqaUb">Link to the Data Set</a><br>
+        </div>
+
+
+     <div id="content">
+        <br>
+        <h1>Supply Sales</h1>
+
+        <h3>Regional Performance</h3>
+
+        <img src="Ecommerce web page-cuate.png" class="image-artsy">
+
+        <input type="checkbox" id="images1">
+        <label for="images1">East</label>
+        <div class="reveal">
+          <p>The East region accounts for 30% of total revenue and 33% of total units sold. </p>
+          <ol>
+            <li>
+            <img src="distribution of items sold in the E.png" class="image-graphs" alt="Distribution of items sold in the East">
+            </li>
+            <br>
+            <li>
+            <img src="Representative performance in the east region.png" class="image-graphs" alt="Representative performance in the east region">
+            </li>
+          </ol>
+        </div>
+<br>
+        <input type="checkbox" id="images2">
+        <label for="images2">West</label>
+        <div class="reveal">
+          <p>The West region accounts for 13% of total revenue and 11% of total units sold. </p>
+          <ol>
+            <li>
+            <img src="distribution of items sold in the W.png" class="image-graphs" alt= "Distribution of items sold in the West">
+            </li>
+            <br>
+            <li>
+            <img src="Representative performance in the west region.png" class="image-graphs" alt="Representative performance in the west region">
+            </li>
+          </ol>
+        </div>
+<br>
+        <input type="checkbox" id="images3">
+        <label for="images3">Central</label>
+        <div class="reveal">
+          <p>The Central region accounts for 57% of total revenue and 56% of total units sold. </p>
+          <ol>
+            <li>
+            <img src="Distribution of items sold in the C.png" class="image-graphs"  alt="Distribution of items sold in the central region">
+            </li>
+            <br>
+            <li>
+            <img src="Representative performance in the central region.png" class="image-graphs" alt="Representative performance in the central region">
+            </li>
+          </ol>
+        </div>
+
+
+
+  </div>
+</body>
+</html>
